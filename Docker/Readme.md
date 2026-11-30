@@ -8,7 +8,7 @@
 
 [LibreDB_Studio](LibreDB_Studio/README.md)
 
-[Ollama](Ollama/README.md)
+[Ollama](Olama/README.md)
 
 [Redis](Redis/README.md)
 
