@@ -33,13 +33,12 @@ docker exec -it ollama ollama run phi4
 docker run -d -p 3000:8081 -v ollama:/root/.ollama -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:ollama
 ```
 
-![task 1](/Docker/Olama/task%201.png)
+![1](1.png)
+
 
 [Открыть чат в браузере](http://localhost:3000)
 или
 [Открыть чат в браузере](http://0.0.0.0:3000)
-
-
 
 или через другой порт:
 ```shell
@@ -52,22 +51,16 @@ docker run -d -p 8081:8080 \
 ```
 [Открыть чат в браузере](http://localhost:8081)
 
-![task 2](/Docker/Olama/task%202.png)
-
-Задать вопрос нейросети:
-
-![task 5](/Docker/Olama/task%205.png)
-
 Загрузить модель, например `llama3.2:1b`
 ```shell
 docker exec -it open-webui ollama pull llama3.2:1b
 ```
 
-![task 3](/Docker/Olama/task%203.png)
+![2](2.png)
 
 показать установленные модели:
 ```shell
 docker exec -it open-webui ollama list
 ```
 
-![task 4](/Docker/Olama/task%204.png)
+![3](3.png)
