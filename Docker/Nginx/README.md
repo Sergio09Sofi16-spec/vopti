@@ -147,7 +147,7 @@ docker stop my-nginx
 docker rm my-nginx
 ```
 
-![Тут нужен скриншот вывода]()
+
 
 Если нужно создать ещё один контейнер из этого образа, то:
 ```shell
@@ -170,7 +170,6 @@ docker images
 docker rmi id_образа
 ```
 
-![Скрин состояния docker images](img/rm_image.png)
 
 ### 4. Проверить работу контейнера
 
@@ -184,17 +183,11 @@ docker run -d --name my-nginx -p 80:80 nginx
 docker images
 ```
 
-![Скрин образа](img/2_images.png)
 
 Показать только запущенные контейнеры
 ```shell
 docker ps
 ```
-или показать все контейнеры (в т.ч. остановленные)
-```shell
-docker ps -a
-```
-![Скрин контейнера](img/contaurer.png)
 
 > Из одного образа можно получить несколько контейнеров!
 
