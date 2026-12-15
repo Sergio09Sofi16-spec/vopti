@@ -6,6 +6,9 @@
 
 ## Задача 3
 ![alt text](image-5.png)
+![alt text](image-6.png)
+https://falstad.com/circuit/circuitjs.html?
+![alt text](image-9.png)
 
 ## Задача 4
 ![alt text](image-2.png)
