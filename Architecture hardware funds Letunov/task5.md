@@ -7,7 +7,7 @@
 ## Задача 3
 ![alt text](image-5.png)
 ![alt text](image-6.png)
-https://falstad.com/circuit/circuitjs.html
+https://falstad.com/circuit/circuitjs.html электронная схема
 ![alt text](image-9.png)
 
 ## Задача 4
