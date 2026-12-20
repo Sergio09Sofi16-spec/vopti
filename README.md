@@ -21,6 +21,6 @@
 - [sopti](https://github.com/Sergio09Sofi16-spec/sopti)
 
 ## Домашнее задание Архитектура аппаратных средств
-- [домашнее задание №1 вариант-5](/vopti/Architecture%20hardware%20funds%20Letunov/task5.md)
+- [домашнее задание №1 вариант-5](/task5.md)
 
-- [домашнее задание №2 вариант-5](/vopti/Architecture%20hardware%20funds%20Letunov/README.md)
+- [домашнее задание №2 вариант-5](/task5-2.md)
